@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """去色散算子（delay-and-sum）Triton 版 —— 用于 NVIDIA 卡的对照实测
-   语义与昇腾 AscendC / AMD HIP 版完全一致:
+   语义与本仓库 HIP 版、参考实现一致:
      out[d][t] = Σ_i data[i][ t + off(d,i) ], 0 ≤ t+off < nT
      off = (int)(4.15e3 * dm[d] * (1/f_i^2 - 1/f_ref^2) / timeReso / dtr)   trunc 向零, f_ref = freq[nF-1]
 """

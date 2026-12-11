@@ -1,5 +1,5 @@
 // 非相干去色散 (delay-and-sum) —— ROCm/HIP 版
-//   与昇腾 AscendC 版 (dsip_v2/op_kernel_dedisperse.cpp) 同一语义:
+//   与参考实现同一语义:
 //     out[d][t] = Σ_i data[i][ t + off(d,i) ], 仅当 0 ≤ t+off < nT
 //     off = (int)(4.15e3 * dm[d] * (1/f_i^2 - 1/f_ref^2) / timeReso / dtr)   // trunc 向零, f_ref = freq[nF-1]
 //   量纲: f 用 MHz, timeReso 用 ms
